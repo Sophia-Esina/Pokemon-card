@@ -1,0 +1,46 @@
+.App {
+    text-align: center;
+    background: #74d2f7;
+    background: linear-gradient(90deg,rgba(116, 210, 247, 1) 0%, rgba(255, 255, 209, 1) 50%, rgba(179, 198, 242, 1) 100%);
+}
+
+.pokemon-cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    justify-items: center;
+}
+
+.pokemon-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 200px;
+    text-align: center;
+}
+
+.pokemon-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.pokemon-image {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: #333;
+    font-weight: 600;
+}
+
+.pokemon-type {
+    font-size: 0.9rem;
+    color: #555;
+    text-transform: capitalize;
+}
